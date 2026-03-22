@@ -1,0 +1,14 @@
+<div>
+  <h1 class="font-bold text-4xl">Pages#home</h1>
+  <p>Find me in app/views/pages/home.html.erb</p>
+
+  <%= form_with url: pages_add_path, method: :get do |form| %>
+    <%= form.label :first_num, "Enter a number:" %>
+    <%= form.number_field :first_num %>
+    <%= form.label :second_num, "Enter another number:" %>
+    <%= form.number_field :second_num %>
+    <%= form.submit "Add the numbers" %>
+  <% end %>
+
+  <%= "#{@first_num} + #{@second_num} = #{@result}" %>
+</div>
